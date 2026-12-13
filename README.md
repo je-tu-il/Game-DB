@@ -7,3 +7,7 @@ Ensemble de scripts Python pour l'indexation, le scraping d'actifs (PDFs de règ
 - Philibert
 - Wikidata / Wikicarpedia
 
+
+## Module fusionné : Game-Revive
+- Intégré dans `revive/` (`revive/index.html`).
+
